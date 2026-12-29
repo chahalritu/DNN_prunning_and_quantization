@@ -1,0 +1,11 @@
+{
+    "accuracy": 0.144,
+    "stats": {
+        "size": 226.77170181274414,
+        "num_params": 59446841
+    },
+    "run_time": 15.924833345413209,
+    "model_path": "../../assets/net/vgg16_hardened_35.pth",
+    "prune_rate": 35,
+    "model_type": "hardened"
+}

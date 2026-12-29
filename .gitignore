@@ -1,0 +1,12 @@
+# Modified to ignore package and notebook artifacts across the project.
+data
+.venv
+src/assets/data
+src/assets/net
+*.egg-info
+src/code/NOTEBOOKS/__pycache__
+**/.DS_Store
+
+src/code/NOTEBOOKS/experiments/data
+.ipynb_checkpoints/
+__pycache__/

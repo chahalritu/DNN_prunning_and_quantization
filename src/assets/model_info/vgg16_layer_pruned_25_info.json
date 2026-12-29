@@ -1,0 +1,11 @@
+{
+    "accuracy": 71.058,
+    "stats": {
+        "size": 527.7921447753906,
+        "num_params": 138357544
+    },
+    "run_time": 0,
+    "model_path": "../../assets/net/vgg16_layer_pruned_25.pth",
+    "prune_rate": 25,
+    "model_type": "layer"
+}
